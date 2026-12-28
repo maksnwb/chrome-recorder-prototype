@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Recorder setup and test</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+  button { font: inherit; padding: 8px 14px; } video { width: 100%; margin-top: 12px; } section { margin: 32px 0; }
+</style>
+<h1>Setup and test</h1>
+<section><h2>1. Microphone</h2><p>Chrome asks for this once.</p><button id="mic">Allow the microphone</button></section>
+<section><h2>2. Key pair</h2><p>Creates a new pair. The public key stays here. The private key is downloaded and not kept. In a real setup it is created and kept on the server.</p><button id="keys">Create key pair</button></section>
+<section><h2>3. What is on this PC?</h2><button id="open">Try to play without the key</button>
+<p><label>Play with the private key: <input type="file" id="key" accept=".json"></label></p></section>
+<p id="result" role="status"></p><video id="player" controls hidden></video>
+<script src="store.js"></script><script src="setup.js"></script></html>

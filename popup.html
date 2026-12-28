@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Record</title>
+<style>
+  body { font: 16px system-ui, sans-serif; width: 260px; margin: 16px; }
+  button { font: inherit; font-weight: 600; width: 100%; padding: 14px; border: 0; border-radius: 8px; color: #fff; background: #1b5e20; cursor: pointer; }
+  button.on { background: #c62828; } button:disabled { opacity: .6; }
+  button:focus-visible { outline: 3px solid #1976d2; outline-offset: 2px; }
+  #message { margin: 12px 0 0; }
+</style>
+<button id="toggle" disabled>Start recording</button>
+<p id="message" role="status"></p>
+<script src="popup.js"></script></html>

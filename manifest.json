@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Screen and voice recorder (prototype)",
+  "version": "0.1.0",
+  "description": "Records the full screen and the microphone, survives a crash, and stores only files the PC itself cannot open.",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Record" },
+  "options_page": "setup.html"
+}
